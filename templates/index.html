@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chess AI</title>
+
+    <!-- Socket.IO -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.min.js"></script>
+
+    <!-- ✅ Correct UMD build of chess.js (browser-safe, no 'export') -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+
+    <!-- ✅ jQuery (needed for chessboard.js 1.0.0) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- ✅ Chessboard.js (requires jQuery) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
+
+    <style>
+        #board { width: 400px; margin: 20px auto; }
+        button { display: block; margin: 10px auto; padding: 8px 16px; }
+    </style>
+</head>
+<body>
+    <div id="board"></div>
+    <button id="aiToggle">Play vs AI</button>
+
+    <!-- ✅ Load your custom JS last so libraries are ready -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
