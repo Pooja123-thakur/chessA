@@ -1,0 +1,25 @@
+[
+  {
+    "Transformations describe how two dimensional figures move around the coordinate plane.": "A rotation turns a shape around a fixed point located in its center. A reflection flips a shape over an axis. A translation moves a shape from one place to another by moving each of its points by the same amount in the same direction."
+  },
+  {
+    "Negative numbers are numbers beneath 0. The absolute value of a number is its non-negative value (ex: 5 and -5 share an absolute value of 5), so the greater the absolute value of a negative number, the lesser the number actually is.": "When adding both numbers that are negative, add their absolute values and put a negative sign before the result. When one number is negative and the other is positive, subtract the smaller absolute value from the larger absolute value. The result takes the sign of the number with the larger absolute value. To subtract a positive number from a negative number, add their absolute values and put a negative sign in front of the result. However, subtracting a negative number from a number is the same as adding the absolute value of that particular number (ex: -5 - (-3) = -5 + 3). Multiplying or dividing a positive and a negative number results in a negative result, while the multiplying or dividing of two positive numbers or two negative numbers results in a positive result."
+  },
+  {
+    "The slope intercept form is the way to write the equation of a straight line, in the form of y=mx+b, where m is the slope of the line (change in y divided by the change in x) and b is the y intercept of the line (the y coordinate of the point on the line with an x coordinate of 0).": "Let us say a line has two points located at (1, 2) and (2, 4) respectively. The slope of this line can be calculated by dividing 2 (change in y) and 1 (change in x), resulting in 2. The y intercept of this line is 0, as y = 0 when x = 0. Therefore, in slope intercept form, this line is represented as y = 2x."
+  },
+  {
+    "The coordinate plane is a graph formed by two intersecting axes, the x axis (runs horizontally) and the y axis (runs vertically). The point at which they intersect is called the origin. The coordinates of a point are represented in the form (x, y).": "Example: a point plotted at (3, 5) is 3 units to the right of the origin (x axis) and 5 units above the origin (y axis)."
+  },
+  {
+    "There are four quadrants on the coordinate plane. Quadrant I has positive x and y values, Quadrant II has negative x values but positive y values, Quadrant III has negative x and y values, while Quadrant IV has positive x values but negative y values.": ""
+  },
+  {
+    "concept": "SurfaceAreaTriangularPyramid",
+    "explanation": "Surface Area calculates the total area that covers the surface of a 3-dimensional shape. The surface area of a triangular pyramid is the base area plus the sum of the areas of the three triangular faces.",
+    "example": "",
+    "questionFormat": "Surface Area of a Triangular Pyramid with Base Area of Val1 and Height of Val2",
+    "answerFormula": "Val1 + ",
+    "numOfValues": 2
+  }
+]

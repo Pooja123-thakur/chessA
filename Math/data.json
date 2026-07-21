@@ -1,0 +1,177 @@
+[
+  {
+    "concept": "Addition",
+    "explanation": "Addition combines numbers to find their total. When the sum in one column is 10 or more, carry the extra digit to the next column on the left.",
+    "example": "Multiple Digit Addition Example: When solving 11+19, you have to first add 1 and 9, which results in 10. Since 10 is a two digit number, only the 0 will go in the ones place while the extra 1 will be carried over to the tens digit column to be added. This results in a sum of 30.",
+    "questionFormat": "Val1 + Val2",
+    "answerFormula": "Val1 + Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "Subtraction",
+    "explanation": "Subtraction finds the difference between numbers. When subtracting, if the digit in the top number is smaller than the digit in the bottom number, you need to borrow from the next column on the left.",
+    "example": "Multiple Digit Subtraction Example: When solving 34 - 17, you first look at the ones place. The digit 4 is smaller than 7, so you borrow 1 from the 3 in the tens place, making it 2. The 1 borrowed is added to the 4, making it 14. Now, subtract 7 from 14 to get 7. Move to the tens column: subtract 1 from 2 to get 1. So, the difference is 17.",
+    "questionFormat": "Val1 - Val2",
+    "answerFormula": "Val1 - Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "Multiplication",
+    "explanation": "Multiplication combines numbers by adding one number to itself a specified number of times.",
+    "example": "Multiple Digit Multiplication Example: When solving 23 x 5, first multiply 5 by 3 to get 15. Write down the 5 and carry over the 1. Next, multiply 5 by 2 to get 10, and add the carried over 1 to get 11. Write down the 11 next to the 5. So, the product is 115.",
+    "questionFormat": "Val1 * Val2",
+    "answerFormula": "Val1 * Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "Division",
+    "explanation": "Division finds how many times a number can go into another number.",
+    "example": "Multiple Digit Division Example: When solving 125 ÷ 5, see how many times 5 fits into the first digit of 125. Since 5 goes into 1 zero times, check 12 instead. 5 fits into 12 twice (2 x 5 = 10), so write down 2, subtract 10 from 12 to get 2, and bring down the 5 to make it 25. Then, see how many times 5 fits into 25, which is 5 times. So, 125 ÷ 5 equals 25.",
+    "questionFormat": "Val1 / Val2",
+    "answerFormula": "Val1 / Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "AreaRectangle",
+    "explanation": "The formula for calculating the area of a rectangle or square is its length times its width.",
+    "example": "A rectangle with the width of 5 feet and length of 4 feet has an area of 20 square feet.",
+    "questionFormat": "Area of a Rectangle with Width of Val1 and Height of Val2",
+    "answerFormula": "Val1 * Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "AreaTriangle",
+    "explanation": "The area of a triangle is half the product of its base and height.",
+    "example": "A triangle with the height of 4 feet and base of 3 feet has an area of 6.",
+    "questionFormat": "Area of a Triangle with Base of Val1 and Height of Val2",
+    "answerFormula": "0.5 * Val1 * Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "AreaTrapezoid",
+    "explanation": "The area of a trapezoid is half the sum of its bases times its height.",
+    "example": "A trapezoid with its base lengths of 4 and 8 and a height of 3 has an area of 18.",
+    "questionFormat": "Area of a Trapezoid with Bases of Val1 and Val2 and Height of Val3",
+    "answerFormula": "(Val1 * Val2 / 2) * Val3",
+    "numOfValues": 3
+  },
+  {
+    "concept": "AreaCircle",
+    "explanation": "The area of a circle is the square of its radius (half of the diameter which is the line that passes through the center of the circle) times pi.",
+    "example": "A circle with the radius of 6 has an area of 36 times pi. For this question, you just have to square the radius. Don't include pi.",
+    "questionFormat": "Area of a Circle with Radius of Val1 (skip the pi step)",
+    "answerFormula": "Val1^2",
+    "numOfValues": 1
+  },
+  {
+    "concept": "VolumeRectangularPrism",
+    "explanation": "Volume calculates the space inside a 3-dimensional shape. The volume of a rectangular prism or cube is its length times width times height.",
+    "example": "",
+    "questionFormat": "Volume of a Rectangular Prism with Length of Val1, Width of Val2, and Height of Val3",
+    "answerFormula": "Val1 * Val2 * Val3",
+    "numOfValues": 3
+  },
+  {
+    "concept": "VolumeTriangularPyramid",
+    "explanation": "Volume calculates the space inside a 3-dimensional shape. The volume of a triangular pyramid is one third of the base area times the height.",
+    "example": "",
+    "questionFormat": "Volume of a Triangular Pyramid with Base Area of Val1 and Height of Val2",
+    "answerFormula": "(1/3) * Val1 * Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "VolumeCone",
+    "explanation": "Volume calculates the space inside a 3-dimensional shape. The volume of a cone is one third of the base area (pi times radius squared) times the height.",
+    "example": "For this question, don't include pi. Just multiply 1/3 with the square of the radius and height.",
+    "questionFormat": "Volume of a Cone with Radius of Val1 and Height of Val2 (skip the pi step)",
+    "answerFormula": "(1/3) * Val1^2 * Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "VolumeCylinder",
+    "explanation": "Volume calculates the space inside a 3-dimensional shape. The volume of a cylinder is the base area (pi times radius squared) times the height.",
+    "example": "For this question, don't include pi. Just square the radius and multiply it by the height.",
+    "questionFormat": "Volume of a Cylinder with Radius of Val1 and Height of Val2 (skip the pi step)",
+    "answerFormula": "Val1^2 * Val2",
+    "numOfValues": 2
+  },
+  {
+    "concept": "VolumeSphere",
+    "explanation": "Volume calculates the space inside a 3-dimensional shape. The volume of a sphere is four thirds of pi times the radius cubed.",
+    "example": "For this question, don't include pi. Just multiply 4/3 with the cube of the radius.",
+    "questionFormat": "Volume of a Sphere with Radius of Val1 (skip the pi step)",
+    "answerFormula": "(4/3) * Val1^3",
+    "numOfValues": 1
+  },
+  {
+    "concept": "SurfaceAreaRectangularPrism",
+    "explanation": "Surface Area calculates the total area that covers the surface of a 3-dimensional shape. The surface area of a rectangular prism or cube is the sum of the areas of all six faces.",
+    "example": "",
+    "questionFormat": "Surface Area of a Rectangular Prism with Length of Val1, Width of Val2, and Height of Val3",
+    "answerFormula": "2 * (Val1 * Val2 + Val1 * Val3 + Val2 * Val3)",
+    "numOfValues": 3
+  },
+  {
+    "concept": "Probability",
+    "explanation": "The probability of an event is its chance of happening. It is determined by dividing the selected outcome by the total of possible outcomes.",
+    "example": "Say there are 6 ice cream choices for you to pick from and you determine what to choose through the rolling of a dice. The probability of each choice becoming your pick is 1/6, as there are six possible outcomes.",
+    "questionFormat": "A magical ball can turn into one of eight colors. What is the chance that the ball turns into one of Val1 different colors?",
+    "answerFormula": "Val1 / 8",
+    "numOfValues": 1
+  },
+  {
+    "concept": "Ratios",
+    "explanation": "A ratio compares two numbers. Equivalent ratios have proportional quantities.",
+    "example": "Say x/4 = 20/40. 40 divided by 10 is equal to 4, so to maintain proportionality, we have to divide 20 by 10 to get x, which is 2.",
+    "questionFormat": "Solve for x: (Val1)/(Val1*2) = (Val*5)/x",
+    "answerFormula": "Val1 * 10",
+    "numOfValues": 1
+  },
+  {
+    "concept": "Rates",
+    "explanation": "A rate compares two quantities with different units. To calculate the unit rate, divide one quantity by the other.",
+    "example": "A human runs ${distance} miles in ${hours} hours. How many miles will the human run in ${newHours} hours?",
+    "questionFormat": "A human runs Val1 miles in Val2 hours. How many miles will the human run in Val3 hours?",
+    "answerFormula": "(Val1 / Val2) * Val3",
+    "numOfValues": 3
+  },
+  {
+    "concept": "Quadratic Equations",
+    "explanation": "A quadratic equation is in the form of ax^2+bx+c = 0, where a is not 0 and a, b and c are constants. To solve a quadratic equation, you use the quadratic formula x = (-b + √b^2 - 4ac)/2a.",
+    "example": "",
+    "questionFormat": "Val1x^2 + Val2x - Val3",
+    "answerFormula": "(-Val2 + √(Val2^2 - 4*Val1*Val3)) / (2*Val1)"
+  },
+  {
+    "concept": "Algebra",
+    "explanation": "Algebra is used to determine the value of a variable.",
+    "example": "To solve an algebraic equation, you first need to simplify both sides of the equations. Combine like terms and apply the distributive property if necessary. In the example ( 3(x+5) = 2x+5+15 ), we are left with ( 3x+15 = 2x+20 ) after we do these steps. We then need to move the variable to one side by performing operations on both sides. In the example, we have to subtract 15 from both sides to get ( 3x = 2x+5 ), and then we have to subtract 2x from both sides to get ( x = 5 ), which is the solution.",
+    "questionFormat": "Solve for x: Val1(x) + Val2 = Val3",
+    "answerFormula": "(Val3 - Val2) / Val1",
+    "numOfValues": 3
+  },
+  {
+    "concept": "Median",
+    "explanation": "The median of a dataset is the average of its middle numbers. When a dataset has an odd amount of numbers, the median is simply the number in the middle. When a dataset has an even amount of numbers, the median is the average of the two middle numbers (their sum divided by 2).",
+    "example": "Say a dataset has 4 numbers, 1, 2, 3 and 4. The median would be 2.5, which is the average of the two middle values.",
+    "questionFormat": "Median of a Dataset with the Values Val1, Val2, Val3, Val4",
+    "answerFormula": "(Val2+Val3)/2",
+    "numOfValues": 4
+  },
+  {
+    "concept": "Range",
+    "explanation": "The range of a dataset is simply the difference between its highest and lowest number.",
+    "example": "",
+    "questionFormat": "Range of a Dataset with the Values Val1, Val2, Val3, Val4",
+    "answerFormula": "(Val2+Val3)/2",
+    "numOfValues": 4
+  },
+  {
+    "concept": "Interquartile Range",
+    "explanation": "The IQR of a dataset is the difference between its upper quartile (median of the higher half of the numbers) and its lower quartile (median of the lower half of the numbers).",
+    "example": "Say a dataset has 5 numbers, 1, 2, 3, 4 and 5. The lower quartile would be 1.5 (average of 1 and 2), and the upper quartile would be 4.5 (average of 4 and 5). The IQR is 3.",
+    "questionFormat": "IQR of a Dataset with the Values Val1, Val2, Val3, Val4, Val5, Val6",
+    "answerFormula": "Val5-Val2",
+    "numOfValues": 6
+  }
+]
